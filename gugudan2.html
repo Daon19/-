@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>구구단 2~9단</title>
+    <style>
+        /* table */
+        table{width: 100%; border-collapse: collapse; border: 1px solid red; margin-bottom: 20px;}
+        td{border: 1px dotted red;}
+
+        /* flex Case */
+        .flexWrap{clear: both; display: flex; border: 1px solid blue; margin-bottom: 20px;}
+        .flexlayout{padding: 5px; border: 1px dotted blue;}
+
+        /* floating Case */
+        .wrap{float: left; width: 100%; border: 1px solid }
+        .wrap::after{content: ""; display: block; clear: both;}
+        .danlayout{float: left; padding: 5px; border: 1px dotted #000;}
+    </style>
+</head>
+<body>
+
+    <!-- table Case -->
+     <!-- <table>
+        <tr>
+            <td>sdf</td>
+            <td>sdf</td>
+            <td>sdf</td>
+        </tr>
+     </table> -->
+    <!-- //table Case -->
+
+    <h2>table Case</h2>
+    <script>
+        // table Case
+        //n 단을 표시하는 숫자
+        document.write("<table><tr>");
+        for(let n=2; n<=9; n++){
+            document.write("<td>");
+            //i 단마다 공해줄 숫자
+            for(let i=1; i<=9; i++){
+                document.write(`${n} * ${i} = ${n * i}<br>`);
+            }
+            document.write("</td>");
+        }
+        document.write("</tr></table>");
+    </script>
+
+    <!-- flex Case -->
+     <!-- <div class="flexWrap">
+        <div class="flexlayout"></div>
+     </div> -->
+    <!-- //flex Case -->
+
+    <h2>flex Case</h2>
+    <script>
+        // flex Case
+        //n 단을 표시하는 숫자
+        document.write("<div class='flexWrap'>");
+        for(let n=2; n<=9; n++){
+            document.write("<div class='flexlayout'>");
+            //i 단마다 공해줄 숫자
+            for(let i=1; i<=9; i++){
+                document.write(`${n} * ${i} = ${n * i}<br>`);
+            }
+            document.write("</div>");
+        }
+        document.write("</div>");
+    </script>
+
+    <!-- floating Case -->
+    <!-- <div class='wrap'>
+        <div class="danlayout"></div>
+    </div> -->
+    <!-- //floating Case -->
+
+    <h2>floating Case</h2>
+    <script>
+        // floating Case
+        //n 단을 표시하는 숫자
+        document.write("<div class='wrap'>");
+        for(let n=2; n<=9; n++){
+            document.write("<div class='danlayout'>");
+            //i 단마다 공해줄 숫자
+            for(let i=1; i<=9; i++){
+                document.write(`${n} * ${i} = ${n * i}<br>`);
+            }
+            document.write("</div>");
+        }
+        document.write("</div>");
+    </script>
+
+</body>
+</html>
